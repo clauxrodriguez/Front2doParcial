@@ -11,6 +11,7 @@ import CartPage from "./pages/Cart/cart";
 import ProductosAdmin from "./pages/Productos/productos";
 import ProductForm from "./pages/Productos/inventario";
 import InventoryPanel from "./pages/Productos/inventarioPanel";
+import ReportesPage from "./pages/Reportes/reportes";
 import RegistroCliente from "./pages/Clientes/registro";
 import ClientList from "./pages/Clientes/ClientList";
 import ClientForm from "./pages/Clientes/ClientForm";
@@ -68,6 +69,7 @@ export default function App() {
 
             {/* Pedidos */}
             <Route path="orders" element={<OrderList />} />
+            <Route path="reports" element={<ReportesPage />} />
             <Route path="orders/completed" element={<OrderList />} />
             <Route path="orders/new" element={<OrderForm />} />
             <Route path="orders/:id" element={<OrderForm />} />

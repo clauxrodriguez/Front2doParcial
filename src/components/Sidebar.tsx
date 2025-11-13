@@ -16,6 +16,7 @@ const navItems: NavItem[] = [
   { to: "/dashboard/products", label: "Productos", icon: "📦" },
     { to: "/dashboard/categories", label: "Categorías", icon: "🏷️" },
     { to: "/dashboard/inventory", label: "Inventario", icon: "📊" },
+    { to: "/dashboard/reports", label: "Reportes", icon: "📝" },
   { to: "/dashboard/orders", label: "Pedidos", icon: "📋" },
   { to: "/dashboard/clients", label: "Clientes", icon: "👥" },
   { 
